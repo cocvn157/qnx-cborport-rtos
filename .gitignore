@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+*.mp4
+*.webm
+*.log
+.DS_Store
+Thumbs.db
+qnx_target/build/
+qnx_target/*.o
+qnx_target/*.a
+qnx_target/qnx_cbor_resmgr
+qnx_target/qnx_cbor_selftest
+qnx_target/qnx_cbor_selftest.exe
